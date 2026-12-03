@@ -3,10 +3,8 @@ library(testthat)
 # Checks the rules in dev/CONVENTIONS.md marked as enforced by a test.
 # When a rule changes, change this file in the same commit.
 
-arrowhead_functions <- setdiff(
-  grep("^arrow_head_", getNamespaceExports("arrowheadr"), value = TRUE),
-  "arrow_head_default"
-)
+arrowhead_functions <- grep("^arrow_head_", getNamespaceExports("arrowheadr"),
+                            value = TRUE)
 
 # Calls that work with default arguments (arrow_head_bezier() needs `x`).
 default_calls <- function(f) {

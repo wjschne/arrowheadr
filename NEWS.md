@@ -1,6 +1,7 @@
 # arrowheadr (development version)
 
 * `arrow_head_reuleaux()` now names its first argument `sides` instead of `n`, so that `n` always means a number of points. Positional calls are unaffected. `n` still works but is deprecated and gives a warning.
+* `arrow_head_default()` is no longer exported. It did nothing and existed only to share argument documentation.
 
 # arrowheadr 1.1.0 _2026-10-13_
 

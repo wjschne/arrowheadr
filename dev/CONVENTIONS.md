@@ -103,7 +103,10 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
 * **DOC-3.** Examples must run without optional packages unless wrapped in
   `if (requireNamespace(...))`. Examples that draw use `plot = TRUE`.
 * **DOC-4.** Argument documentation that is shared lives in
-  `arrow_head_default()` and is inherited, not copied.
+  `arrow_head_default()` and is inherited, not copied. That function is
+  internal (not exported, `@keywords internal`), and it must keep its help
+  page, because `@inheritParams` does not work with `@noRd`. Decided
+  2026-12-03; it was exported through 1.1.0 but does nothing.
 * **DOC-5.** The list of preset icon names in `arrow_head_icon()` must match
   the `icon` column of `data-raw/icons.csv` and the names of `arrowheads`.
 * **DOC-6.** Function names, package names, and arguments are in backticks in
@@ -154,6 +157,5 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
 Departures found in existing code. Decide each one (fix it, or accept it and
 rewrite the rule), then delete the row.
 
-| # | Rule | Where | Departure |
-|---|------|-------|-----------|
-| 6 | DOC-4 | `arrow_head_default()` | Exported although it does nothing; it is only a documentation source and is marked `@keywords internal`. Consider `@noRd`-style inheritance or leaving it exported on purpose. |
+None at present. Add a table here (columns: #, Rule, Where, Departure) when a
+departure is found.
