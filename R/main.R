@@ -276,6 +276,12 @@ rev_matrix_cols <- function(x) {
 #'
 #' @return plot
 #' @export
+#'
+#' @examples
+#' plot_arrowhead(arrow_head_reuleaux())
+#' plot_arrowhead(arrow_head_icon("leaf"),
+#'                displayline = FALSE,
+#'                displaypoints = FALSE)
 plot_arrowhead <- function(x,
                            displayline = TRUE,
                            displaypoints = TRUE) {
@@ -945,6 +951,14 @@ arrow_head_latex <- function(point = c(1, 0),
 #' leaf <- arrow_head_icon(x = "leaf", plot = TRUE)
 #' lozenge <- arrow_head_icon(x = "lozenge", plot = TRUE)
 #' spade <- arrow_head_icon(x = "spade", plot = TRUE)
+#' chippenham <- arrow_head_icon(x = "chippenham", plot = TRUE)
+#' enterprise <- arrow_head_icon(x = "enterprise", plot = TRUE)
+#' flame <- arrow_head_icon(x = "flame", plot = TRUE)
+#' gateway <- arrow_head_icon(x = "gateway", plot = TRUE)
+#' latex_icon <- arrow_head_icon(x = "latex", plot = TRUE)
+#' latexprime <- arrow_head_icon(x = "latexprime", plot = TRUE)
+#' saxon <- arrow_head_icon(x = "saxon", plot = TRUE)
+#' vikingleaf <- arrow_head_icon(x = "vikingleaf", plot = TRUE)
 arrow_head_icon <- function(x = "stardestoyer",
                             rotate = 0,
                             rescale = c(1, 1),

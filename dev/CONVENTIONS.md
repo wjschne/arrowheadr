@@ -152,6 +152,4 @@ rewrite the rule), then delete the row.
 |---|------|-------|-----------|
 | 3 | ARG-1, ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides and is the first argument, and the point count is fixed at 361. The conventions test exempts it. |
 | 4 | ARG-2 | `arrow_head_deltoid()` | Default `rotate = pi` and `rescale = c(1, .5)` differ from the shared defaults. The conventions test exempts its `rescale`. |
-| 5 | DOC-2 | `plot_arrowhead()`, `arrow_head_deltoid()` | No `@examples`. |
 | 6 | DOC-4 | `arrow_head_default()` | Exported although it does nothing; it is only a documentation source and is marked `@keywords internal`. Consider `@noRd`-style inheritance or leaving it exported on purpose. |
-| 7 | DOC-5 | `arrow_head_icon()` | Icon list in `@param x` and in examples should be checked against `data-raw/icons.csv` (new icons were added in 1.1.0). |

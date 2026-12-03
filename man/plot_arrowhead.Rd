@@ -19,3 +19,9 @@ plot
 \description{
 Plot arrowhead
 }
+\examples{
+plot_arrowhead(arrow_head_reuleaux())
+plot_arrowhead(arrow_head_icon("leaf"),
+               displayline = FALSE,
+               displaypoints = FALSE)
+}
