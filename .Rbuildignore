@@ -17,3 +17,5 @@
 ^vignettes/articles$
 ^\.positai$
 ^\.claude$
+^CLAUDE\.md$
+^AGENTS\.md$
