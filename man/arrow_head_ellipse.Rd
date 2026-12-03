@@ -2,7 +2,7 @@
 % Please edit documentation in R/main.R
 \name{arrow_head_ellipse}
 \alias{arrow_head_ellipse}
-\title{Make arrrowhead with ellipse}
+\title{Make arrowhead with ellipse}
 \usage{
 arrow_head_ellipse(
   a = 1,
@@ -42,7 +42,7 @@ order given. Functions whose shapes are already in unit coordinates
 a matrix
 }
 \description{
-Make arrrowhead with ellipse
+Make arrowhead with ellipse
 }
 \examples{
 ellipsehead <- arrow_head_ellipse(plot = TRUE, b = .5)

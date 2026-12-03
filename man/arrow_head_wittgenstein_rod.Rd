@@ -2,7 +2,7 @@
 % Please edit documentation in R/main.R
 \name{arrow_head_wittgenstein_rod}
 \alias{arrow_head_wittgenstein_rod}
-\title{Make arrowhead with Wittengenstein's Rod}
+\title{Make arrowhead with Wittgenstein's Rod}
 \usage{
 arrow_head_wittgenstein_rod(
   fixed_point = c(1.1, 0),

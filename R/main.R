@@ -444,7 +444,7 @@ arrow_head_bezier <- function(x,
 
 
 
-#' Make arrrowhead with ellipse
+#' Make arrowhead with ellipse
 #'
 #' @param a width of ellipse
 #' @param b height of ellipse
@@ -700,7 +700,7 @@ arrow_head_reuleaux <- function(sides = 3,
 
 }
 
-#' Make arrowhead with Wittengenstein's Rod
+#' Make arrowhead with Wittgenstein's Rod
 #'
 #' See https://en.wikipedia.org/wiki/Wittgenstein's_rod
 #'
@@ -1123,7 +1123,7 @@ arrow_head_function <- function(.fun = stats::dnorm,
 #'   \item{enterprise}{Outline of Star Trek USS Enterprise insignia}
 #'   \item{executor}{Outline of the Executor spacecraft from Star Wars}
 #'   \item{flame}{Flame-shaped arrowhead}
-#'   \item{gateway}{Inpsired by the St. Louis Gateway arch}
+#'   \item{gateway}{Inspired by the St. Louis Gateway arch}
 #'   \item{latex}{Inspired by TikZ's latex arrowhead}
 #'   \item{latexprime}{Inspired by TikZ's latex' arrowhead}
 #'   \item{leaf}{Curved leaf arrowhead}

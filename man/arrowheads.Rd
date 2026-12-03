@@ -14,7 +14,7 @@ A list of matrices with xy coordinates
 \item{enterprise}{Outline of Star Trek USS Enterprise insignia}
 \item{executor}{Outline of the Executor spacecraft from Star Wars}
 \item{flame}{Flame-shaped arrowhead}
-\item{gateway}{Inpsired by the St. Louis Gateway arch}
+\item{gateway}{Inspired by the St. Louis Gateway arch}
 \item{latex}{Inspired by TikZ's latex arrowhead}
 \item{latexprime}{Inspired by TikZ's latex' arrowhead}
 \item{leaf}{Curved leaf arrowhead}
