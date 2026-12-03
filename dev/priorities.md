@@ -20,9 +20,8 @@ Last reviewed: 2026-12-03
 
 ## Package quality
 
-- [ ] Add tests for the arrowhead functions that do not yet have one (compare `NAMESPACE` exports against `tests/testthat/test-arrowheads.R`)
 - [ ] Decide the "Open inconsistencies" in `dev/CONVENTIONS.md`, starting with the `transformations` defaults (rows 1 and 2)
-- [ ] Add a `tests/testthat/test-conventions.R` that checks the *Checked* rules (shared argument defaults, return structure of every `arrow_head_*()` function, icon names match `arrowheads`)
+- [x] Add a `tests/testthat/test-conventions.R` that checks the *Checked* rules (done 2026-12-03: shared argument defaults and order, return structure of every `arrow_head_*()` function, icon names match `arrowheads`). Extend it as inconsistencies are decided.
 
 ## Backlog
 

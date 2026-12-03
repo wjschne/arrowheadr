@@ -8,8 +8,8 @@ entries, and reviews can refer to.
 
 * A change that sets or changes a convention updates this file in the same
   commit.
-* Rules marked *Checked* are enforced by a test in `tests/testthat/`.
-  Others rely on review. Prefer adding a check over adding prose.
+* Rules marked *Checked* are enforced by `tests/testthat/test-conventions.R`
+  (ARG-1, ARG-2, ARG-4, RET-1, RET-4, RET-5, DOC-5). Others rely on review. Prefer adding a check over adding prose.
 * Before each CRAN release, review this file against the code (see
   `dev/priorities.md`).
 * Known departures from a rule are listed under [Open
@@ -39,7 +39,8 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
 * **ARG-1.** Every `arrow_head_*()` function takes its shape parameters first,
   in the order a user would most likely set them, followed by `rotate`,
   `rescale`, `nudge`, `transformations`, `n` (when the function has one), and
-  `plot`.
+  `plot`. Extra display options that only matter when plotting (such as
+  `show_controls` in `arrow_head_bezier()`) may follow `plot`.
 * **ARG-2.** The shared arguments keep one meaning and one default everywhere:
   `rotate = 0` (radians), `rescale = c(1, 1)`, `nudge = c(0, 0)`,
   `plot = FALSE`. They are documented once in `arrow_head_default()` and
@@ -146,8 +147,8 @@ rewrite the rule), then delete the row.
 |---|------|-------|-----------|
 | 1 | ARG-4 | `arrow_head_bezier()`, `arrow_head_latex()`, `arrow_head_icon()`, `arrow_head_function()`, `arrow_head_catenary()` | Default `transformations` omit `"unitizer"` (probably intended, since their shapes are already in unit coordinates). Confirm and say so in the docs. |
 | 2 | ARG-4 | `transformer()` | Default order is `unitizer, rescaler, nudger, rotater`; every `arrow_head_*()` function uses `unitizer, rotater, rescaler, nudger`. |
-| 3 | ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides, and the point count is fixed at 361. |
-| 4 | ARG-1 | `arrow_head_deltoid()` | Default `rotate = pi` and `rescale = c(1, .5)` differ from the shared defaults. |
+| 3 | ARG-1, ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides and is the first argument, and the point count is fixed at 361. The conventions test exempts it. |
+| 4 | ARG-2 | `arrow_head_deltoid()` | Default `rotate = pi` and `rescale = c(1, .5)` differ from the shared defaults. The conventions test exempts its `rescale`. |
 | 5 | DOC-2 | `plot_arrowhead()`, `arrow_head_deltoid()` | No `@examples`. |
 | 6 | DOC-4 | `arrow_head_default()` | Exported although it does nothing; it is only a documentation source and is marked `@keywords internal`. Consider `@noRd`-style inheritance or leaving it exported on purpose. |
 | 7 | DOC-5 | `arrow_head_icon()` | Icon list in `@param x` and in examples should be checked against `data-raw/icons.csv` (new icons were added in 1.1.0). |
