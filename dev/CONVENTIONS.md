@@ -112,6 +112,10 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
 * **DOC-6.** Function names, package names, and arguments are in backticks in
   prose. Package names in DESCRIPTION are in single quotes (CRAN rule).
 * **DOC-7.** New words that the spell checker flags go in `inst/WORDLIST`.
+* **DOC-8.** Document with the latest released roxygen2 (decided 2026-12-03).
+  When `devtools::document()` bumps `Config/roxygen2/version` in `DESCRIPTION`,
+  commit the bump together with the regenerated `man/` files, rather than
+  reverting it.
 
 ## Tests
 
