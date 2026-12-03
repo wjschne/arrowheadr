@@ -40,7 +40,8 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
   in the order a user would most likely set them, followed by `rotate`,
   `rescale`, `nudge`, `transformations`, `n` (when the function has one), and
   `plot`. Extra display options that only matter when plotting (such as
-  `show_controls` in `arrow_head_bezier()`) may follow `plot`.
+  `show_controls` in `arrow_head_bezier()`) may follow `plot`, as may a deprecated argument kept for
+  backward compatibility (`n` in `arrow_head_reuleaux()`).
 * **ARG-2.** The shared arguments keep one meaning and one default everywhere:
   `rotate = 0` (radians), `rescale = c(1, 1)`, `nudge = c(0, 0)`,
   `plot = FALSE`. They are documented once in `arrow_head_default()` and
@@ -69,7 +70,9 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
   they pipe naturally.
 * **ARG-7.** `n` is the number of points used to draw a curve. A different
   quantity (such as the number of sides of a Reuleaux polygon) gets a
-  different name or a clear exception under Open inconsistencies.
+  different name (`sides` in `arrow_head_reuleaux()`, renamed from `n` on
+  2026-12-03; the old name still works with a deprecation warning, to be
+  removed in a later release).
 * **ARG-8.** Do not use the native pipe (`|>`) or the `\(x)` function
   shorthand in package code. The package supports R >= 3.5. Scripts in
   `data-raw/` and vignettes are exempt.
@@ -153,5 +156,4 @@ rewrite the rule), then delete the row.
 
 | # | Rule | Where | Departure |
 |---|------|-------|-----------|
-| 3 | ARG-1, ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides and is the first argument, and the point count is fixed at 361. The conventions test exempts it. |
 | 6 | DOC-4 | `arrow_head_default()` | Exported although it does nothing; it is only a documentation source and is marked `@keywords internal`. Consider `@noRd`-style inheritance or leaving it exported on purpose. |

@@ -140,16 +140,29 @@ test_that("arrow_head_reuleaux returns correct structure", {
   expect_arrowhead(arrow_head_reuleaux())
 })
 
-test_that("arrow_head_reuleaux always has 361 rows regardless of n", {
-  # n is vertex count, not point count; the curve always uses 361 points
-  expect_equal(nrow(arrow_head_reuleaux(n = 3)), 361)
-  expect_equal(nrow(arrow_head_reuleaux(n = 5)), 361)
+test_that("arrow_head_reuleaux always has 361 rows regardless of sides", {
+  # sides is vertex count, not point count; the curve always uses 361 points
+  expect_equal(nrow(arrow_head_reuleaux(sides = 3)), 361)
+  expect_equal(nrow(arrow_head_reuleaux(sides = 5)), 361)
 })
 
-test_that("arrow_head_reuleaux n = 4 produces different shape from n = 3", {
-  r3 <- arrow_head_reuleaux(n = 3)
-  r4 <- arrow_head_reuleaux(n = 4)
+test_that("arrow_head_reuleaux sides = 4 produces different shape from sides = 3", {
+  r3 <- arrow_head_reuleaux(sides = 3)
+  r4 <- arrow_head_reuleaux(sides = 4)
   expect_false(identical(r3, r4))
+})
+
+test_that("arrow_head_reuleaux accepts sides as the first argument", {
+  expect_identical(arrow_head_reuleaux(4), arrow_head_reuleaux(sides = 4))
+})
+
+test_that("arrow_head_reuleaux n is deprecated but still works", {
+  expect_warning(old <- arrow_head_reuleaux(n = 4), "deprecated")
+  expect_identical(old, arrow_head_reuleaux(sides = 4))
+  expect_error(
+    suppressWarnings(arrow_head_reuleaux(sides = 4, n = 5)),
+    "not both"
+  )
 })
 
 # ── arrow_head_wittgenstein_rod ───────────────────────────────────────────────

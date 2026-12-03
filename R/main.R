@@ -646,7 +646,9 @@ arrow_head_deltoid <- function(d = 2.6,
 
 #' Make reuleaux polygons
 #'
-#' @param n number of vertices
+#' @param sides number of vertices (sides) of the polygon
+#' @param n Deprecated. Use `sides` instead. If supplied, a warning is given
+#'   and its value is used for `sides`.
 #' @inheritParams arrow_head_default
 #'
 #' @return a matrix
@@ -654,23 +656,34 @@ arrow_head_deltoid <- function(d = 2.6,
 #'
 #' @examples
 #' triangle <- arrow_head_reuleaux(plot = TRUE)
-#' diamond <- arrow_head_reuleaux(n = 4, plot = TRUE)
+#' diamond <- arrow_head_reuleaux(sides = 4, plot = TRUE)
 #' acute_triangle <- triangle <- arrow_head_reuleaux(rescale = c(1, .5), plot = TRUE)
-#' sharp_diamond <- arrow_head_reuleaux(n = 4, rescale = c(1, .4), plot = TRUE)
-arrow_head_reuleaux <- function(n = 3,
-                                    rotate = 0,
-                                    rescale = c(1, 1),
-                                    nudge = c(0, 0),
-                                    transformations = c("unitizer",
-                                                        "rotater",
-                                                        "rescaler",
-                                                        "nudger"),
-                                    plot = FALSE) {
+#' sharp_diamond <- arrow_head_reuleaux(sides = 4, rescale = c(1, .4), plot = TRUE)
+arrow_head_reuleaux <- function(sides = 3,
+                                rotate = 0,
+                                rescale = c(1, 1),
+                                nudge = c(0, 0),
+                                transformations = c("unitizer",
+                                                    "rotater",
+                                                    "rescaler",
+                                                    "nudger"),
+                                plot = FALSE,
+                                n = NULL) {
+  if (!is.null(n)) {
+    if (!missing(sides)) {
+      stop("Supply `sides`, not both `sides` and the deprecated `n`.",
+           call. = FALSE)
+    }
+    warning("The `n` argument of `arrow_head_reuleaux()` is deprecated; ",
+            "use `sides` instead.",
+            call. = FALSE)
+    sides <- n
+  }
   theta <- seq(0, 2 * pi, length.out = 361)
-  g <- (pi / n) * (2 * floor(n * theta / (2 * pi)) + 1)
+  g <- (pi / sides) * (2 * floor(sides * theta / (2 * pi)) + 1)
 
-  x <- 2 * cos(pi / (2 * n)) * cos(.5 * (theta + g)) - cos(g)
-  y <- 2 * cos(pi / (2 * n)) * sin(.5 * (theta + g)) - sin(g)
+  x <- 2 * cos(pi / (2 * sides)) * cos(.5 * (theta + g)) - cos(g)
+  y <- 2 * cos(pi / (2 * sides)) * sin(.5 * (theta + g)) - sin(g)
 
   xy <- cbind(x = x, y = y)
   xy <- transformer(xy,

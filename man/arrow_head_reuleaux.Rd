@@ -5,16 +5,17 @@
 \title{Make reuleaux polygons}
 \usage{
 arrow_head_reuleaux(
-  n = 3,
+  sides = 3,
   rotate = 0,
   rescale = c(1, 1),
   nudge = c(0, 0),
   transformations = c("unitizer", "rotater", "rescaler", "nudger"),
-  plot = FALSE
+  plot = FALSE,
+  n = NULL
 )
 }
 \arguments{
-\item{n}{number of vertices}
+\item{sides}{number of vertices (sides) of the polygon}
 
 \item{rotate}{rotation angle in radians}
 
@@ -28,6 +29,9 @@ order given. Functions whose shapes are already in unit coordinates
 \code{arrow_head_icon()}, \code{arrow_head_latex()}) omit \code{"unitizer"} by default.}
 
 \item{plot}{plot arrowhead if TRUE}
+
+\item{n}{Deprecated. Use \code{sides} instead. If supplied, a warning is given
+and its value is used for \code{sides}.}
 }
 \value{
 a matrix
@@ -37,7 +41,7 @@ Make reuleaux polygons
 }
 \examples{
 triangle <- arrow_head_reuleaux(plot = TRUE)
-diamond <- arrow_head_reuleaux(n = 4, plot = TRUE)
+diamond <- arrow_head_reuleaux(sides = 4, plot = TRUE)
 acute_triangle <- triangle <- arrow_head_reuleaux(rescale = c(1, .5), plot = TRUE)
-sharp_diamond <- arrow_head_reuleaux(n = 4, rescale = c(1, .4), plot = TRUE)
+sharp_diamond <- arrow_head_reuleaux(sides = 4, rescale = c(1, .4), plot = TRUE)
 }

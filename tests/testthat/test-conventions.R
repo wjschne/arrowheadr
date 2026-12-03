@@ -46,8 +46,7 @@ test_that("ARG-1: shared arguments come in the standard order", {
     expect_false(is.unsorted(pos), info = f)
     # shape parameters come first: `rotate` is never the first argument unless
     # the function has no shape parameters
-    # arrow_head_reuleaux() is a known exception: its `n` is the number of
-    # sides and comes first (Open inconsistencies, row 3)
+    # arrow_head_reuleaux() has a deprecated `n` after `plot` (ARG-1)
     if ("n" %in% nm && f != "arrow_head_reuleaux") {
       expect_true(match("transformations", nm) < match("n", nm), info = f)
       expect_true(match("n", nm) < match("plot", nm), info = f)
