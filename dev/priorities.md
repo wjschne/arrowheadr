@@ -7,7 +7,7 @@ Last reviewed: 2026-12-03
 ## Before the next CRAN release
 
 - [ ] Review `dev/CONVENTIONS.md` against the code, and decide or fix its open inconsistencies (every release). The table was started 2026-12-03 and none of its rows have been decided yet.
-- [ ] Add a NEWS.md entry for every change since 1.1.0 under `# arrowheadr (development version)` (the heading is currently empty). Check `git log` since the 1.1.0 release: new arrowhead types (`c74e9ff`), favicon update.
+- [x] Add a NEWS.md entry for every change since 1.1.0 (done 2026-12-03; checked `git log`, and bumped `DESCRIPTION` to 1.1.0.9000). Keep adding bullets as changes land, and choose the release number (1.2.0 is likely, because of the `n` deprecation and the un-export).
 - [ ] `devtools::document()`, then `devtools::check()` with no errors, warnings, or notes
 - [ ] `devtools::spell_check()` (add legitimate words to `inst/WORDLIST`)
 - [ ] `urlchecker::url_check()`
