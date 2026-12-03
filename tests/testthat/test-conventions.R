@@ -64,6 +64,23 @@ test_that("ARG-4: transformations are valid transformer() steps", {
   }
 })
 
+test_that("ARG-4: only unit-coordinate shapes omit unitizer by default", {
+  unit_shapes <- c("arrow_head_bezier", "arrow_head_catenary",
+                   "arrow_head_function", "arrow_head_icon",
+                   "arrow_head_latex")
+  for (f in arrowhead_functions) {
+    tr <- eval(formals(get(f, envir = asNamespace("arrowheadr")))$transformations)
+    expect_equal("unitizer" %in% tr, !(f %in% unit_shapes), info = f)
+  }
+})
+
+test_that("ARG-4: transformer() keeps its documented default order", {
+  expect_identical(
+    eval(formals(transformer)$transformations),
+    c("unitizer", "rescaler", "nudger", "rotater")
+  )
+})
+
 # ── RET-1, RET-4 ──────────────────────────────────────────────────────────────
 
 test_that("RET-1: every arrowhead function returns a numeric x, y matrix", {

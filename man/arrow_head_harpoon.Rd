@@ -28,7 +28,10 @@ arrow_head_harpoon(
 
 \item{nudge}{a single value or 2-length vector for nudging in x and y}
 
-\item{transformations}{a vector of transformation functions}
+\item{transformations}{a vector of transformation functions, applied in the
+order given. Functions whose shapes are already in unit coordinates
+(\code{arrow_head_bezier()}, \code{arrow_head_catenary()}, \code{arrow_head_function()},
+\code{arrow_head_icon()}, \code{arrow_head_latex()}) omit \code{"unitizer"} by default.}
 
 \item{plot}{plot arrowhead if TRUE}
 }

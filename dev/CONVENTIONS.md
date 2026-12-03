@@ -53,7 +53,12 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
   in the order given. Functions that build a shape centered on the origin and
   sized arbitrarily include `"unitizer"` first; functions whose shape is
   already in unit coordinates (Bezier, LaTeX, icons, `arrow_head_function()`)
-  omit it. See [Open inconsistencies](#open-inconsistencies) for departures.
+  omit it (decided 2026-12-03; documented under `transformations` in
+  `arrow_head_default()` and pinned by a test). `transformer()` keeps its own default order (`unitizer`, `rescaler`,
+  `nudger`, `rotater`), which differs from the `arrow_head_*()` default
+  (decided 2026-12-03: leave as is, to avoid changing results for existing
+  callers); the difference is documented in `?transformer` and pinned by a
+  test. See [Open inconsistencies](#open-inconsistencies) for departures.
 * **ARG-5.** Angles are in radians unless the function has a `degrees`
   argument (`arrow_head_harpoon()`, `rotater()`), which defaults to the
   documented unit.
@@ -145,8 +150,6 @@ rewrite the rule), then delete the row.
 
 | # | Rule | Where | Departure |
 |---|------|-------|-----------|
-| 1 | ARG-4 | `arrow_head_bezier()`, `arrow_head_latex()`, `arrow_head_icon()`, `arrow_head_function()`, `arrow_head_catenary()` | Default `transformations` omit `"unitizer"` (probably intended, since their shapes are already in unit coordinates). Confirm and say so in the docs. |
-| 2 | ARG-4 | `transformer()` | Default order is `unitizer, rescaler, nudger, rotater`; every `arrow_head_*()` function uses `unitizer, rotater, rescaler, nudger`. |
 | 3 | ARG-1, ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides and is the first argument, and the point count is fixed at 361. The conventions test exempts it. |
 | 4 | ARG-2 | `arrow_head_deltoid()` | Default `rotate = pi` and `rescale = c(1, .5)` differ from the shared defaults. The conventions test exempts its `rescale`. |
 | 5 | DOC-2 | `plot_arrowhead()`, `arrow_head_deltoid()` | No `@examples`. |

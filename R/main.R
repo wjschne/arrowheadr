@@ -167,6 +167,13 @@ rotater <- function(x,
 
 #' Do transformations in a desired order
 #'
+#' Transformations are applied in the order given in `transformations`. The
+#' default order here (`unitizer`, `rescaler`, `nudger`, `rotater`) differs
+#' from the default used by the `arrow_head_*()` functions (`unitizer`,
+#' `rotater`, `rescaler`, `nudger`). The order matters when `rescale` differs
+#' between x and y, because rotating then rescaling is not the same as
+#' rescaling then rotating.
+#'
 #' @param x a 2-column matrix
 #' @param rescale a single value or a vector with length equal to the number of columns in x
 #' @param rotate angle in radians unless degrees is true
@@ -310,7 +317,10 @@ plot_arrowhead <- function(x,
 #' @param rotate rotation angle in radians
 #' @param rescale a single value or 2-length vector for scaling in x and y
 #' @param nudge a single value or 2-length vector for nudging in x and y
-#' @param transformations a vector of transformation functions
+#' @param transformations a vector of transformation functions, applied in the
+#'   order given. Functions whose shapes are already in unit coordinates
+#'   (`arrow_head_bezier()`, `arrow_head_catenary()`, `arrow_head_function()`,
+#'   `arrow_head_icon()`, `arrow_head_latex()`) omit `"unitizer"` by default.
 #' @param n number of points in polygon
 #' @param plot plot arrowhead if TRUE
 #'

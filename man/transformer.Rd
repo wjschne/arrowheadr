@@ -33,7 +33,12 @@ transformer(
 a matrix
 }
 \description{
-Do transformations in a desired order
+Transformations are applied in the order given in \code{transformations}. The
+default order here (\code{unitizer}, \code{rescaler}, \code{nudger}, \code{rotater}) differs
+from the default used by the \verb{arrow_head_*()} functions (\code{unitizer},
+\code{rotater}, \code{rescaler}, \code{nudger}). The order matters when \code{rescale} differs
+between x and y, because rotating then rescaling is not the same as
+rescaling then rotating.
 }
 \examples{
 
