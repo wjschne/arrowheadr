@@ -2,4 +2,24 @@
 
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔
 
-* Removed all instances of shorthand function and pipe |>
+## Test environments
+
+* Local Windows 11, R 4.6.2 (`devtools::check()`, including vignettes)
+* GitHub Actions (R-CMD-check): macOS (release), Windows (release), Ubuntu
+  (release, devel, oldrel-1)
+
+## Changes in this version
+
+* `arrow_head_reuleaux()`: the first argument is renamed from `n` to `sides`.
+  `n` still works but is deprecated and gives a warning. Positional calls are
+  unaffected.
+* `arrow_head_default()` is no longer exported. It had an empty body and
+  existed only to share argument documentation, which is still inherited
+  internally.
+* Documentation improvements (defaults of `transformations`, new examples,
+  typo fixes).
+
+## Reverse dependencies
+
+`ggdiagram` and `unusualprofile` use arrowheadr;
+neither calls `arrow_head_default()` or `arrow_head_reuleaux()`.
