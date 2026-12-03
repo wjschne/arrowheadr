@@ -44,7 +44,10 @@ add the name to the `@param x` list of `arrow_head_icon()`, and add an example.
 * **ARG-2.** The shared arguments keep one meaning and one default everywhere:
   `rotate = 0` (radians), `rescale = c(1, 1)`, `nudge = c(0, 0)`,
   `plot = FALSE`. They are documented once in `arrow_head_default()` and
-  inherited with `@inheritParams arrow_head_default`.
+  inherited with `@inheritParams arrow_head_default`. Exception (decided
+  2026-12-03): `arrow_head_deltoid()` defaults to `rotate = pi` and
+  `rescale = c(1, .5)`, because its default orientation and proportions are chosen to
+  look like an arrowhead. The conventions test exempts its `rescale`.
 * **ARG-3.** `rescale` and `nudge` accept a single value or a length-2 vector
   (x and y). Matrix helpers (`rescaler()`, `nudger()`) accept a single value or
   one value per column, and say so in an error message when the length is
@@ -151,5 +154,4 @@ rewrite the rule), then delete the row.
 | # | Rule | Where | Departure |
 |---|------|-------|-----------|
 | 3 | ARG-1, ARG-7 | `arrow_head_reuleaux()` | `n` is the number of sides and is the first argument, and the point count is fixed at 361. The conventions test exempts it. |
-| 4 | ARG-2 | `arrow_head_deltoid()` | Default `rotate = pi` and `rescale = c(1, .5)` differ from the shared defaults. The conventions test exempts its `rescale`. |
 | 6 | DOC-4 | `arrow_head_default()` | Exported although it does nothing; it is only a documentation source and is marked `@keywords internal`. Consider `@noRd`-style inheritance or leaving it exported on purpose. |
