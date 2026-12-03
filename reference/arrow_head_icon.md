@@ -37,7 +37,14 @@ arrow_head_icon(
 
 - transformations:
 
-  a vector of transformation functions
+  a vector of transformation functions, applied in the order given.
+  Functions whose shapes are already in unit coordinates
+  ([`arrow_head_bezier()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_bezier.md),
+  [`arrow_head_catenary()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_catenary.md),
+  [`arrow_head_function()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_function.md),
+  `arrow_head_icon()`,
+  [`arrow_head_latex()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_latex.md))
+  omit `"unitizer"` by default.
 
 - plot:
 
@@ -69,4 +76,20 @@ leaf <- arrow_head_icon(x = "leaf", plot = TRUE)
 lozenge <- arrow_head_icon(x = "lozenge", plot = TRUE)
 
 spade <- arrow_head_icon(x = "spade", plot = TRUE)
+
+chippenham <- arrow_head_icon(x = "chippenham", plot = TRUE)
+
+enterprise <- arrow_head_icon(x = "enterprise", plot = TRUE)
+
+flame <- arrow_head_icon(x = "flame", plot = TRUE)
+
+gateway <- arrow_head_icon(x = "gateway", plot = TRUE)
+
+latex_icon <- arrow_head_icon(x = "latex", plot = TRUE)
+
+latexprime <- arrow_head_icon(x = "latexprime", plot = TRUE)
+
+saxon <- arrow_head_icon(x = "saxon", plot = TRUE)
+
+vikingleaf <- arrow_head_icon(x = "vikingleaf", plot = TRUE)
 ```

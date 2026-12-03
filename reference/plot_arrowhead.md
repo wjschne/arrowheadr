@@ -25,3 +25,13 @@ plot_arrowhead(x, displayline = TRUE, displaypoints = TRUE)
 ## Value
 
 plot
+
+## Examples
+
+``` r
+plot_arrowhead(arrow_head_reuleaux())
+
+plot_arrowhead(arrow_head_icon("leaf"),
+               displayline = FALSE,
+               displaypoints = FALSE)
+```

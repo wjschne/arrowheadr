@@ -52,7 +52,13 @@ arrow_head_latex(
 
 - transformations:
 
-  a vector of transformation functions
+  a vector of transformation functions, applied in the order given.
+  Functions whose shapes are already in unit coordinates
+  ([`arrow_head_bezier()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_bezier.md),
+  [`arrow_head_catenary()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_catenary.md),
+  [`arrow_head_function()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_function.md),
+  [`arrow_head_icon()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_icon.md),
+  `arrow_head_latex()`) omit `"unitizer"` by default.
 
 - n:
 

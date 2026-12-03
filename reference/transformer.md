@@ -1,6 +1,11 @@
 # Do transformations in a desired order
 
-Do transformations in a desired order
+Transformations are applied in the order given in `transformations`. The
+default order here (`unitizer`, `rescaler`, `nudger`, `rotater`) differs
+from the default used by the `arrow_head_*()` functions (`unitizer`,
+`rotater`, `rescaler`, `nudger`). The order matters when `rescale`
+differs between x and y, because rotating then rescaling is not the same
+as rescaling then rotating.
 
 ## Usage
 

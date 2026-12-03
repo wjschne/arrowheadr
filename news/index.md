@@ -2,7 +2,23 @@
 
 ## arrowheadr (development version)
 
-## arrowheadr 1.1.0 *2026-05-02*
+- [`arrow_head_reuleaux()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_reuleaux.md)
+  now names its first argument `sides` instead of `n`, so that `n`
+  always means a number of points. Positional calls are unaffected. `n`
+  still works but is deprecated and gives a warning.
+- [`arrow_head_default()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_default.md)
+  is no longer exported. It did nothing and existed only to share
+  argument documentation.
+- Documented the default `transformations` of each function, and how the
+  default order in
+  [`transformer()`](https://wjschne.github.io/arrowheadr/reference/transformer.md)
+  differs from the `arrow_head_*()` functions.
+- Added examples for
+  [`plot_arrowhead()`](https://wjschne.github.io/arrowheadr/reference/plot_arrowhead.md)
+  and for every icon in
+  [`arrow_head_icon()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_icon.md).
+
+## arrowheadr 1.1.0 *2026-10-13*
 
 - Reorganized Tutorial
 - Added function to make reuleaux polygons
