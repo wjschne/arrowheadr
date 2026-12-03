@@ -1,6 +1,6 @@
-# Make arrrowhead with ellipse
+# Make arrowhead with ellipse
 
-Make arrrowhead with ellipse
+Make arrowhead with ellipse
 
 ## Usage
 

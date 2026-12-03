@@ -36,7 +36,7 @@ A list of matrices with xy coordinates
 
 - gateway:
 
-  Inpsired by the St. Louis Gateway arch
+  Inspired by the St. Louis Gateway arch
 
 - latex:
 

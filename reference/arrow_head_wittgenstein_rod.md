@@ -1,4 +1,4 @@
-# Make arrowhead with Wittengenstein's Rod
+# Make arrowhead with Wittgenstein's Rod
 
 See https://en.wikipedia.org/wiki/Wittgenstein's_rod
 

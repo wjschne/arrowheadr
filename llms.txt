@@ -103,7 +103,7 @@ Figure 2: Using arrowheadr with ggdiagram
 - [`arrow_head_catenary()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_catenary.md)
   : Make catenary arrowhead
 - [`arrow_head_ellipse()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_ellipse.md)
-  : Make arrrowhead with ellipse
+  : Make arrowhead with ellipse
 - [`arrow_head_function()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_function.md)
   : Make arrowheads with any function
 - [`arrow_head_harpoon()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_harpoon.md)
@@ -120,7 +120,7 @@ Figure 2: Using arrowheadr with ggdiagram
 - [`arrow_head_trefoil()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_trefoil.md)
   : Make trefoil arrowhead
 - [`arrow_head_wittgenstein_rod()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_wittgenstein_rod.md)
-  : Make arrowhead with Wittengenstein's Rod
+  : Make arrowhead with Wittgenstein's Rod
 - [`arrowheads`](https://wjschne.github.io/arrowheadr/reference/arrowheads.md)
   : Arrowheads
 - [`nudger()`](https://wjschne.github.io/arrowheadr/reference/nudger.md)
