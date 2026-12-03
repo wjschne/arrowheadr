@@ -1,6 +1,6 @@
 # Changelog
 
-## arrowheadr (development version)
+## arrowheadr 1.1.1 *2026-12-03*
 
 - [`arrow_head_reuleaux()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_reuleaux.md)
   now names its first argument `sides` instead of `n`, so that `n`
