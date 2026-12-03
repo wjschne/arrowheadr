@@ -8,7 +8,6 @@
 ^\.github$
 ^data-raw$
 ^dev$
-^codecov\.yml$
 ^revdep$
 ^cran-comments\.md$
 ^CRAN-SUBMISSION$
