@@ -5,6 +5,11 @@ VignetteBuilder field but no prebuilt vignette index." The tutorial had been
 excluded from the build by `.Rbuildignore`. It is now a Quarto vignette in
 `vignettes/`, and the Quarto CLI is declared in `SystemRequirements`.
 
+A second pretest failed on R-devel Windows while re-building the vignette:
+"there is no package called 'stringi'" (a transitive dependency of the
+suggested package 'ggdiagram'). The vignette now evaluates its code only when
+all the suggested packages it needs, including 'stringi', can be loaded.
+
 ## R CMD check results
 
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔

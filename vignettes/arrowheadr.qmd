@@ -14,6 +14,27 @@ vignette: >
 ```{r}
 #| label: setup
 #| include: false
+# Evaluate code only if every suggested package the vignette needs can be
+# loaded (CRAN check machines may lack some, e.g., stringi on R-devel Windows).
+vignette_pkgs <- c("dplyr", "ggarrow", "ggdiagram", "ggforce", "ggplot2",
+                   "ragg", "stringi", "tibble")
+can_run <- all(vapply(vignette_pkgs, requireNamespace, logical(1),
+                      quietly = TRUE))
+knitr::opts_chunk$set(eval = can_run)
+```
+
+```{r}
+#| label: not-run-message
+#| eval: !expr '!can_run'
+#| echo: false
+#| results: asis
+cat("> **Note:** The code in this vignette was not run because some suggested",
+    "packages were not available when it was built.\n")
+```
+
+```{r}
+#| label: load
+#| include: false
 library(arrowheadr)
 library(ggarrow)
 library(ggplot2)
