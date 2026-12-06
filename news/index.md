@@ -17,6 +17,9 @@
   [`plot_arrowhead()`](https://wjschne.github.io/arrowheadr/reference/plot_arrowhead.md)
   and for every icon in
   [`arrow_head_icon()`](https://wjschne.github.io/arrowheadr/reference/arrow_head_icon.md).
+- The tutorial is now a package vignette
+  ([`vignette("arrowheadr")`](https://wjschne.github.io/arrowheadr/articles/arrowheadr.md))
+  instead of a website-only article.
 
 ## arrowheadr 1.1.0 *2026-10-13*
 
