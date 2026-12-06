@@ -16,7 +16,7 @@ Last reviewed: 2026-12-03
 - [ ] Rebuild the README (`README.qmd` to `README.md`) and the pkgdown site (`pkgdown::build_site()`)
 - [ ] Update `cran-comments.md` and the version in `DESCRIPTION`
 - [ ] `devtools::check_win_devel()` and `rhub::rhub_check()`
-- [ ] Confirm the Quarto tutorial in `vignettes/articles/arrowheadr.qmd` still renders
+- [ ] Confirm the Quarto tutorial in `vignettes/arrowheadr.qmd` still renders
 
 ## Package quality
 

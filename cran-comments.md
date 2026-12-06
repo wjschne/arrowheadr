@@ -1,3 +1,10 @@
+## Resubmission
+
+This is a resubmission. The incoming pretest gave a NOTE: "Package has a
+VignetteBuilder field but no prebuilt vignette index." The tutorial had been
+excluded from the build by `.Rbuildignore`. It is now a Quarto vignette in
+`vignettes/`, and the Quarto CLI is declared in `SystemRequirements`.
+
 ## R CMD check results
 
 0 errors ✔ | 0 warnings ✔ | 0 notes ✔

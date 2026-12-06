@@ -11,12 +11,11 @@
 ^revdep$
 ^cran-comments\.md$
 ^CRAN-SUBMISSION$
-^vignettes/articles/\.quarto$
-^vignettes/articles/*_files$
-^vignettes/articles$
 ^\.positai$
 ^\.claude$
 ^CLAUDE\.md$
 ^AGENTS\.md$
 ^vignettes/\.quarto$
 ^README\.qmd$
+^vignettes/.*\.html$
+^vignettes/.*_files$

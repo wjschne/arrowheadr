@@ -4,6 +4,7 @@
 * `arrow_head_default()` is no longer exported. It did nothing and existed only to share argument documentation.
 * Documented the default `transformations` of each function, and how the default order in `transformer()` differs from the `arrow_head_*()` functions.
 * Added examples for `plot_arrowhead()` and for every icon in `arrow_head_icon()`.
+* The tutorial is now a package vignette (`vignette("arrowheadr")`) instead of a website-only article.
 
 # arrowheadr 1.1.0 _2026-10-13_
 

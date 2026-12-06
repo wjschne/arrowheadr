@@ -31,11 +31,14 @@ Suggests:
     ggplot2,
     knitr,
     quarto,
+    ragg,
     testthat (>= 3.0.0),
     tibble,
     viridis
 VignetteBuilder:
     quarto
+SystemRequirements: Quarto command line tools
+    (<https://github.com/quarto-dev/quarto-cli>)
 Config/Needs/website: quarto
 Config/roxygen2/version: 8.1.2
 Config/testthat/edition: 3
