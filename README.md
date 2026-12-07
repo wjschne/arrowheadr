@@ -9,6 +9,8 @@ status](https://www.r-pkg.org/badges/version/arrowheadr.png)](https://CRAN.R-pro
 [![Lifecycle:
 stable](https://img.shields.io/badge/lifecycle-stable-brightgreen.svg)](https://lifecycle.r-lib.org/articles/stages.html#stable)
 [![R-CMD-check](https://github.com/wjschne/arrowheadr/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/wjschne/arrowheadr/actions/workflows/R-CMD-check.yaml)
+[![R-universe
+version](https://wjschne.r-universe.dev/arrowheadr/badges/version.png)](https://wjschne.r-universe.dev/arrowheadr)
 <!-- badges: end -->
 
 ## Purpose
