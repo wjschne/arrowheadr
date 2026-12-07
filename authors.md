@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/wjschne/arrowheadr/blob/v1.1.1/inst/CITATION)
+[`inst/CITATION`](https://github.com/wjschne/arrowheadr/blob/master/inst/CITATION)
 
 Schneider WJ (2023). *arrowheadr: Custom arrows for ggplot2 via
 ggarrow*.
